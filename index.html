@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Web Portfolio</h1>
+    </header>
+    <nav>
+        Learning HTML step-by-step
+        <ul>
+            <li><a href="#AboutMe">About Me</a></li>
+            <li><a href="#WebDev">Web Development Basics</a></li>
+            <li><a href="#SampleCode">Sample Code</a></li>
+            <li><a href="#Weekly">Weekly Schedule</a></li>
+            <li><a href="#LabDetails">Lab Details</a></li>
+            <li><a href="#ContactMe">Contact Me</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2 id="AboutMe">About Me</h2>
+            <figure>
+                <img src="https://img.freepik.com/premium-vector/print_1150217-428.jpg" alt="My Front Portrait" width="300">
+                <figcaption>This is a figure element with an image and caption.</figcaption>
+            </figure>
+            <p>I love web development!<br>
+            It allows me to build cool things with just code. <br>
+            HTML uses tags like &lt;div&gt; and &lt;section&gt; to organize content.
+            </p>
+        </section>
+        <section>
+            <h2 id="WebDev">Web Development Basics</h2>
+            <p>
+                HTML stands for HyperText Markup Language. It structures content using tags like <small>&lt;h1&gt;</small>, <small>&lt;p&gt;</small>, and <small>&lt;img&gt;</small>.
+            </p>
+        </section>
+        <section>
+            <h2 id="SampleCode">Sample Code</h2>
+            <pre>function hello() {
+    console.log("Hello, world!");
+}
+            </pre>
+            <blockquote>&ldquo;Web development is like magic &mdash; except it's real and you can learn it.&rdquo;</blockquote>
+        </section>
+        <section>
+            <h2 id ="Weekly">Weekly Schedule</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Activity</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>Lecture</td>
+                        <td>10:00 AM</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>Lab</td>
+                        <td>2:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>Project Work</td>
+                        <td>1:00 PM</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">&copy; 2025 D. Matias - All rights reserved</td>
+                    </tr>
+            </table>
+        </section>
+        <section>
+            <h2 id="LabDetails">Lab Details</h2>
+            <p>Lab sessions take place every Wednesday in EnGeo2203 at 2:00 PM. Attendance is required.</p>
+        </section>
+
+        <section>
+            <h2 id="ContactMe">Contact Me</h2>
+            <form action="#" method="">
+                <div>
+                    <label for="Name">Name:</label><br>
+                    <input type="text" id="Name">
+                </div><br>
+                <div>
+                    <label for="Email">Email:</label><br>
+                    <input type="email" id="Email">
+                </div><br>
+                <div>
+                    <label for="Color">Favorite Color:</label><br>
+                    <input type="color" id="Color">
+                </div><br>
+                <div>
+                    <label for="Birthday">Birthday</label><br>
+                    <input type="date" id="Birthday">
+                </div><br>
+                <div>
+                    <label for="Question">Are you enjoying this lab?</label><br>
+                    <input type="radio">Yes <br>
+                    <input type="radio">No
+                </div><br>
+                <div>
+                    <label for="Course">Course:</label><br>
+                    <select name="Course "id="Course">
+                        <option value="">select your option</option>
+                        <option value="IT301">IT301</option>
+                        <option value="IT333">IT333</option>
+                    </select>
+                </div><br>
+                <div>
+                    <label for="Feedback">Any feedback?</label><br>
+                    <textarea name="Feedback" id="Feedback" rows="3" cols="30"></textarea>
+                </div><br>
+                <div>
+                    <input type="button">
+                </div>
+
+
+            </form>
+        </section>
+
+        <footer>
+            <p>Made with &hearts; and HTML.</p>
+            <p>&copy; 2025 D. Matias. All rights reserved.</p>
+            <p>Last updated: September 2, 2025</p>
+        </footer>
+    </main>
+</body>
+</html>
